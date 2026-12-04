@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chandra Hasini Kandikonda – Portfolio</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#E9EEF7; --paper:#FFFFFF; --ink:#14213D; --muted:#566074; --accent:#2B59FF; --soft:#EAF0FF; --line:#D5DDEC;
+  --head:'Bricolage Grotesque','Trebuchet MS',sans-serif; --body:'Public Sans','Segoe UI',Arial,sans-serif;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0E1424;--paper:#161E33;--ink:#EAF0FF;--muted:#9AA7C2;--accent:#7C9BFF;--soft:#1F2B4D;--line:#2A3555;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0E1424;--paper:#161E33;--ink:#EAF0FF;--muted:#9AA7C2;--accent:#7C9BFF;--soft:#1F2B4D;--line:#2A3555;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.6;font-size:16px}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.sheet{max-width:960px;margin:32px auto;background:var(--paper);border:1px solid var(--line);border-radius:6px;display:grid;grid-template-columns:300px 1fr;overflow:hidden}
+aside{background:var(--ink);color:var(--paper);padding:40px 28px}
+:root[data-theme="dark"] aside,:root:not([data-theme="light"]) aside{--x:1}
+aside h1{font-family:var(--head);font-weight:800;font-size:2.1rem;line-height:1.05;margin:0 0 6px}
+aside .role{color:#B9C8F5;margin:0 0 28px}
+aside h2{font-family:var(--head);font-size:1.05rem;margin:28px 0 10px;border-bottom:1px solid rgba(255,255,255,.25);padding-bottom:6px}
+aside a{color:#8FAAFF}
+aside ul{list-style:none;padding:0;margin:0}
+aside li{margin:6px 0;font-size:.95rem;overflow-wrap:anywhere}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:rgba(255,255,255,.14);padding:3px 10px;border-radius:99px;font-size:.88rem}
+main{padding:40px 36px}
+main h2{font-family:var(--head);font-weight:700;font-size:1.35rem;margin:0 0 14px;color:var(--accent)}
+section{margin-bottom:34px}
+p{margin:0 0 10px;max-width:68ch}
+.item{margin-bottom:20px;padding-left:14px;border-left:3px solid var(--soft)}
+.item h3{font-family:var(--head);font-size:1.08rem;margin:0}
+.meta{color:var(--muted);font-size:.9rem;margin:2px 0 6px}
+.item ul{margin:6px 0 0;padding-left:18px}
+.item li{margin:3px 0}
+.tools{display:inline-block;margin-top:6px;font-size:.88rem;background:var(--soft);padding:2px 10px;border-radius:4px}
+.bar{display:flex;gap:10px;justify-content:flex-end;max-width:960px;margin:16px auto 0;padding:0 12px}
+.bar button{font:inherit;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px 14px;cursor:pointer}
+@media (max-width:760px){
+  .sheet{grid-template-columns:1fr;margin:12px;border-radius:6px}
+  aside,main{padding:28px 22px}
+}
+@media print{
+  .bar{display:none}
+  body{background:#fff}
+  .sheet{margin:0;border:0;box-shadow:none}
+  aside{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="bar"><button id="theme" type="button">Switch theme</button></div>
+<div class="sheet">
+  <aside>
+    <h1>Chandra Hasini Kandikonda</h1>
+    <p class="role">B.Tech CSE student, 3rd year</p>
+
+    <h2>Contact</h2>
+    <ul>
+      <li><a href="tel:+917780646379">+91 77806 46379</a></li>
+      <li>Hyderabad, Telangana</li>
+      <li><a href="https://linkedin.com/in/chandrahasinikandikonda">linkedin.com/in/chandrahasinikandikonda</a></li>
+      <li><a href="https://github.com/hasini596">github.com/hasini596</a></li>
+    </ul>
+
+    <h2>Skills</h2>
+    <div class="chips"><span>HTML</span><span>CSS</span><span>Java</span><span>Python</span><span>SQL</span></div>
+
+    <h2>Languages</h2>
+    <ul><li>English</li><li>Telugu</li><li>Hindi</li></ul>
+  </aside>
+
+  <main>
+    <section>
+      <h2>About me</h2>
+      <p>I am a third-year B.Tech CSE student at Sreyas Institute of Engineering and Technology who enjoys solving problems with code. I am looking for a fresher role where I can learn quickly, write clean programs and contribute to a team.</p>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <h3>B.Tech in Computer Science and Engineering</h3>
+        <p class="meta">Sreyas Institute of Engineering and Technology, JNTUH · 2024 – 2028 · CGPA: 8.5 (till now)</p>
+      </div>
+      <div class="item">
+        <h3>Intermediate (MPC)</h3>
+        <p class="meta">Your Junior College · Year – Year · 97%</p>
+      </div>
+      <div class="item">
+        <h3>Secondary School (10th)</h3>
+        <p class="meta">Your School Name · Year · 10 CGPA</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Relevant coursework</h2>
+      <div class="item">
+        <ul>
+          <li>Design and Analysis of Algorithms</li>
+          <li>Computer Networks</li>
+          <li>Web Technologies (PHP, XML, Servlets, JSP, JavaScript)</li>
+        </ul>
+      </div>
+    </section>
+    <section>
+      <h2>Internships and training</h2>
+      <div class="item">
+        <h3>Web Development Front-End Intern, 1Stop.ai</h3>
+        <p class="meta">Jun 2026 · 60 days · Remote</p>
+        <ul><li>Project-based web development internship, completed remotely.</li></ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Activities and achievements</h2>
+      <div class="item">
+        <ul>
+          <li>Part of the TEDx team, 2025</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+</div>
+<script>
+(function(){
+  var root=document.documentElement,btn=document.getElementById('theme');
+  var dark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
+  btn.addEventListener('click',function(){
+    dark=!dark;
+    root.setAttribute('data-theme',dark?'dark':'light');
+  });
+})();
+</script>
+</body>
+</html>
